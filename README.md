@@ -1,49 +1,58 @@
-<h1 align="center">Hi 👋, I'm Emad Adel</h1>
-<h3 align="center">Multi-Cloud Solution Architect | Enterprise Architecture | Microsoft Certified Trainer</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=emadadel2008&label=Profile%20views&color=0e75b6&style=flat" alt="emadadel2008" />
-</p>
+  <!-- Animated Typing Header -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=800&color=0078D4&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Hi+%F0%9F%91%8B%2C+I'm+Emad+Adel;Multi-Cloud+Solution+Architect+%E2%98%81%EF%B8%8F" alt="Typing SVG" />
+  </a>
 
-<p align="center">
- </div>
-<div id="header" align="center">
-  <div>
-  </div>
-  <a href="https://mvp.microsoft.com/en-US/mvp/profile/b6a5bd91-5ebd-4c84-8965-023a95273093?wt.mc_id=MVP_353010"><img src="https://github.com/michaelmsonne/michaelmsonne/assets/49366751/15b969a0-e7b6-43f1-84fa-df37d160e065" alt="Microsoft MVP"/></a>
+  <h3>Microsoft MVP | MCT Regional Lead | Enterprise Architect | Cloud Strategist</h3>
 
-<a href="https://mvp.microsoft.com/en-US/mvp/profile/b6a5bd91-5ebd-4c84-8965-023a95273093?wt.mc_id=MVP_353010">
-  <img src="https://www.mctcommunity.org/wp-content/uploads/2024/09/MCT-badge-regional-lead_no_year.png" 
-       alt="Microsoft MCT" 
-       width="100" 
-       height="100"/>
-</a></div>
-</p>
+  <!-- Profile views -->
+  <img src="https://komarev.com/ghpvc/?username=emadadel2008&label=Profile%20views&color=0078D4&style=flat-square" alt="emadadel2008" />
+  &nbsp;
+  <img src="https://img.shields.io/github/followers/emadadel2008?label=Followers&style=flat-square&color=0078D4" alt="GitHub Followers" />
+
+</div>
 
 ---
+
+<!-- MVP & MCT Badges -->
 <div align="center">
-  <a href="https://www.linkedin.com/in/emadadel/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  <a href="https://mvp.microsoft.com/en-US/mvp/profile/b6a5bd91-5ebd-4c84-8965-023a95273093?wt.mc_id=MVP_353010">
+    <img src="https://github.com/michaelmsonne/michaelmsonne/assets/49366751/15b969a0-e7b6-43f1-84fa-df37d160e065" alt="Microsoft MVP" height="100"/>
   </a>
-  <a href="https://x.com/emadadel2008" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  </a>
-  <a href="https://www.instagram.com/egyptazurecommunity" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-  <a href="https://www.facebook.com/emadadel87" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="facebook logo"  />
-  </a>
-  <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="telegram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="whatsapp logo"  />
-  <a href="https://www.youtube.com/@EmadAdel2008" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
+  &nbsp;&nbsp;
+  <a href="https://mvp.microsoft.com/en-US/mvp/profile/b6a5bd91-5ebd-4c84-8965-023a95273093?wt.mc_id=MVP_353010">
+    <img src="https://www.mctcommunity.org/wp-content/uploads/2024/09/MCT-badge-regional-lead_no_year.png" alt="Microsoft MCT Regional Lead" width="100" height="100"/>
   </a>
 </div>
 
-###
+---
 
-
+<!-- Social Links -->
+<div align="center">
+  <a href="https://www.linkedin.com/in/emadadel/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/emadadel2008" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="Twitter" />
+  </a>
+  <a href="https://www.youtube.com/@EmadAdel2008" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="YouTube" />
+  </a>
+  <a href="https://medium.com/@emadadel2008" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Medium&logo=medium&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="Medium" />
+  </a>
+  <a href="https://www.instagram.com/egyptazurecommunity" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="Instagram" />
+  </a>
+  <a href="https://www.facebook.com/emadadel87" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="Facebook" />
+  </a>
+  <a href="https://egyptazurecommunity.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Blog&logo=wordpress&label=&color=21759B&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="Blog" />
+  </a>
+</div>
 
 ###
 
@@ -91,39 +100,77 @@
 
 ###
 ---
-## 😎 About Me  
-- ☁️ Multi-Cloud Solution Architect (Azure, AWS, Alibaba Cloud).  
-- 👨‍🏫 Microsoft Certified Trainer (MCT) since 2012 .  
-- 🚀 16+ years of experience in IT.  
-- 🔭 Currently working at Senior Cloud Architect at VOIS   
-- 🛠️ Specialized in Cloud Strategy, Migration, and Security.  
-- 👥 Founder of **Egypt Azure Community** and SharePoint Egypt Community.  
-- 🎥 Content Creator: Azure, Microsoft 365, Cloud Architecture.  
+## 😎 About Me
+
+> *Passionate cloud leader, architect, educator, and community builder with 18+ years of IT experience across enterprise and cloud-scale environments.*
+
+| 🔹 | Details |
+|---|---|
+| ☁️ | **Multi-Cloud Solution Architect** — Azure, AWS & Alibaba Cloud |
+| 👨‍🏫 | **Microsoft Certified Trainer (MCT)** since 2012 — training & mentoring thousands of professionals |
+| 🏆 | **Microsoft MVP** — recognized for community impact and technical expertise |
+| 🚀 | **18+ years** of experience in IT infrastructure, cloud strategy & digital transformation |
+| 🔭 | Currently **Senior Cloud Architect @ VOIS** |
+| 🛠️ | Specialized in **Cloud Strategy, Migration, Governance & Security** |
+| 👥 | Founder of **Egypt Azure Community** & **SharePoint Egypt Community** |
+| 🎥 | Content Creator covering **Azure, Microsoft 365 & Cloud Architecture** |
+| 🌍 | Based in **Egypt** — serving clients globally |
 
 ---
 
-## 🔧 Skills  
-- Azure | AWS | Alibaba Cloud  
-- Infrastructure as Code (Terraform, Bicep)  
-- Cloud Security & Compliance  
-- Microsoft 365 | Intune | Teams  
+## 🔧 Skills
+
+<div align="left">
+
+**☁️ Cloud Platforms**
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Alibaba Cloud](https://img.shields.io/badge/Alibaba_Cloud-FF6A00?style=for-the-badge&logo=alibabacloud&logoColor=white)
+
+**🏗️ Infrastructure & DevOps**
+![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
+![Bicep](https://img.shields.io/badge/Bicep-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+
+**🔐 Security & Compliance**
+![Microsoft Defender](https://img.shields.io/badge/Microsoft_Defender-0078D4?style=for-the-badge&logo=microsoftsecurity&logoColor=white)
+![Zero Trust](https://img.shields.io/badge/Zero_Trust-5E0B15?style=for-the-badge&logoColor=white)
+![ISO 27001](https://img.shields.io/badge/ISO_27001-0078D4?style=for-the-badge&logoColor=white)
+
+**📦 Microsoft 365 & Productivity**
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoft365&logoColor=white)
+![Intune](https://img.shields.io/badge/Intune-0078D4?style=for-the-badge&logo=microsoftintune&logoColor=white)
+![Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?style=for-the-badge&logo=microsoftteams&logoColor=white)
+
+</div>
 
 ---
 
-## 💼 Work Experience  
-- **Cloud Solution Architect @ KlayyTech**  
-  Leading cloud migration & digital transformation projects.  
+## 💼 Work Experience
 
-- **Technical Consultant @ RAQMEYAT**  
-  Focused on Microsoft 365 & Azure governance.  
+### 🏢 Senior Cloud Architect — VOIS *(Current)*
+> Leading enterprise cloud architecture, driving large-scale Azure & multi-cloud transformation programs for a global telecom organization.
+
+### 🏢 Cloud Solution Architect — KlayyTech
+> Spearheaded cloud migration strategies and digital transformation initiatives, reducing infrastructure costs and accelerating time-to-market for clients.
+
+### 🏢 Technical Consultant — RAQMEYAT
+> Delivered Microsoft 365 & Azure governance solutions, focusing on identity, compliance, and security for enterprise customers.
 
 ---
 
-## 📽️ Content & Community  
-- 🎥 [YouTube - EL-WARSHA Series](https://www.youtube.com/playlist?list=PLgkvelrNjp1EXTcpOYSlUOKQUxdiK1dAE)
-- 🎥 [Think Like an Architect](https://www.youtube.com/playlist?list=PLgkvelrNjp1HiEJkiCDA8kK3KHV-_7SEE)
-- 👥 Founder of **Egypt Azure Community**  
-- 🧑‍🏫 Microsoft Certified Trainer (MCT)  
+## 📽️ Content & Community
+
+| Platform | Series / Channel | Topic |
+|---|---|---|
+| 🎥 [YouTube](https://www.youtube.com/@EmadAdel2008) | [EL-WARSHA](https://www.youtube.com/playlist?list=PLgkvelrNjp1EXTcpOYSlUOKQUxdiK1dAE) | Hands-on Cloud Labs in Arabic |
+| 🎥 [YouTube](https://www.youtube.com/@EmadAdel2008) | [Think Like an Architect](https://www.youtube.com/playlist?list=PLgkvelrNjp1HiEJkiCDA8kK3KHV-_7SEE) | Cloud Architecture Deep-Dives |
+| 📝 [Medium](https://medium.com/@emadadel2008) | Articles & Tutorials | Azure, DevOps, Security |
+| 👥 Community | [Egypt Azure Community](https://egyptazurecommunity.com) | Founder & Lead |
+| 🧑‍🏫 Training | Microsoft Certified Trainer (MCT) | Since 2012 |
 
 ---
 
@@ -260,11 +307,18 @@
 
 ---
 
+## 🏆 GitHub Trophies
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=emadadel2008&theme=algolia&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies" />
+</p>
+
+---
+
 ## 📊 GitHub Stats  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=emadadel2008&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=emadadel2008&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=emadadel2008&theme=radical" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=emadadel2008&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=emadadel2008&layout=compact&theme=radical&langs_count=8" alt="Top Languages" />
 </p>
 
 ------
@@ -295,9 +349,23 @@
 
 ---
 
-## 📬 Contact Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emadadel/)  
-[![YouTube](https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@EgyptAzureCommunity)  
-[![Twitter](https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/emadadel2008)  
-[![Medium](https://img.shields.io/badge/Medium-black?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@emadadel2008)  
-[![Blog](https://img.shields.io/badge/Blog-azure-blue?style=for-the-badge&logo=wordpress&logoColor=white)](https://egyptazurecommunity.com)  
+## 📬 Contact Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emadadel/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@EmadAdel2008)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/emadadel2008)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@emadadel2008)
+[![Blog](https://img.shields.io/badge/Blog-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://egyptazurecommunity.com)
+
+</div>
+
+---
+
+<div align="center">
+  <i>⭐ If you find my work useful, consider starring my repos and subscribing to my YouTube channel!</i>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0078D4&height=100&section=footer" alt="footer" />
+</div>
+
